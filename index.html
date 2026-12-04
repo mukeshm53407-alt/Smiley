@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drawing Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">🎨 Drawing Studio</div>
+        <p>Create your imagination</p>
+    </header>
+
+    <main class="container">
+
+        <section class="toolbar">
+
+            <h2>Drawing Tools</h2>
+
+            <div class="tool-group">
+                <label>Select Shape</label>
+                <select id="shape">
+                    <option value="freehand">Freehand</option>
+                    <option value="line">Line</option>
+                    <option value="rectangle">Rectangle</option>
+                    <option value="circle">Circle</option>
+                    <option value="eraser">Eraser</option>
+                </select>
+            </div>
+
+            <div class="tool-group">
+                <label>Drawing Color</label>
+                <input type="color" id="color" value="#7c3aed">
+            </div>
+
+            <div class="tool-group">
+                <label>Line Width: <span id="widthValue">5</span>px</label>
+                <input type="range" id="width"
+                       min="1" max="30" value="5">
+            </div>
+
+            <div class="button-group">
+                <button id="clear" class="clear-btn">
+                    Clear Canvas
+                </button>
+
+                <button id="download" class="download-btn">
+                    Download Drawing
+                </button>
+            </div>
+
+        </section>
+
+        <section class="drawing-area">
+            <div class="canvas-header">
+                <h2>My Canvas</h2>
+                <span>Start drawing below</span>
+            </div>
+
+            <canvas id="canvas" width="1200" height="650"></canvas>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Drawing Studio | Created using HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

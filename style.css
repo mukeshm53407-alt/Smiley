@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f1020;
+    color: white;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    padding: 25px;
+    background: #191a30;
+    border-bottom: 1px solid #343450;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+.header p {
+    color: #aaa;
+    margin-top: 8px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 25px;
+    padding: 30px;
+}
+
+.toolbar, .drawing-area {
+    background: #1b1c32;
+    padding: 22px;
+    border-radius: 15px;
+    border: 1px solid #343450;
+}
+
+.toolbar h2, .canvas-header h2 {
+    color: #c4b5fd;
+    margin-bottom: 22px;
+}
+
+.tool-group {
+    margin-bottom: 25px;
+}
+
+.tool-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #ddd;
+    font-weight: bold;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background: #292a43;
+    color: white;
+    border: 1px solid #555;
+}
+
+input[type="color"] {
+    width: 100%;
+    height: 45px;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #8b5cf6;
+    cursor: pointer;
+}
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+.clear-btn {
+    background: #dc3545;
+    color: white;
+}
+
+.download-btn {
+    background: #7c3aed;
+    color: white;
+}
+
+.canvas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.canvas-header span {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: white;
+    border-radius: 10px;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+}
+
+@media (max-width: 750px) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .canvas-header {
+        display: block;
+    }
+}
